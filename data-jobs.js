@@ -2,7 +2,7 @@
 // status: "aberta" | "fechada" | "desconhecido"
 // firstSeen: data (AAAA-MM-DD) em que a vaga entrou na lista → a página marca como NOVA.
 // info: observações da busca. Candidaturas e notas da usuária ficam salvas no navegador.
-window.JOBS_UPDATED = "2026-12-01";
+window.JOBS_UPDATED = "2026-12-02";
 window.SEED_JOBS = [
 // ---------- PORTUGAL ----------
 {"title":"OutSystems Developer","company":"Neotalent Conclusion","country":"PT","city":"Lisboa","workMode":"híbrido","seniority":"","posted":"2026-11-28","status":"aberta","url":"https://www.itjobs.pt/oferta/519564/outsystems-developer","source":"itjobs.pt","language":"inglês fluente","visa":"","salary":"","info":"Contrato sem termo, cliente do setor de seguros; possibilidade de trabalho remoto. Português não exigido (só inglês fluente). Válida até 28/12.","firstSeen":"2026-11-30"},
