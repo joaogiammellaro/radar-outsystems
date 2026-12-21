@@ -1,4 +1,4 @@
-// Vagas OutSystems (IT / PT / NL) — atualizado pela busca automática.
+// Vagas OutSystems (IT / PT / NL) — atualizado pela busca automática. Última conferência: 2026-12-21 14:04 UTC.
 // status: "aberta" | "fechada" | "desconhecido"
 // firstSeen: data (AAAA-MM-DD) em que a vaga entrou na lista → a página marca como NOVA.
 // info: observações da busca. Candidaturas e notas da usuária ficam salvas no navegador.
